@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bebas+Neue&family=Bitcount+Ink:wght@100..900&family=Dancing+Script:wght@400..700&family=Pacifico&family=Roboto:ital,wght@0,100..900;1,100..900&family=Style+Script&family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Watches</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: rgba(255, 180, 18, 0.815);
+      padding: 10px 20px;
+      position: relative;
+    }
+
+    .watches {
+      font-size: 30px;
+      font-weight: 800;
+      color: white;
+      cursor: pointer;
+    }
+
+    ul {
+      list-style-type: none;
+      display: flex;
+      gap: 5%;
+    }
+
+    ul li a {
+      text-decoration: none;
+      color: white;
+      font-size: 18px;
+      transition: 0.5s ease;
+    }
+
+    ul li a:hover {
+      color: red;
+    }
+
+    /* Hamburger menu icon */
+    .menu-icon {
+      display: none;
+      flex-direction: column;
+      cursor: pointer;
+    }
+
+    .menu-icon div {
+      width: 25px;
+      height: 3px;
+      background-color: white;
+      margin: 3px;
+    }
+   
+    .bg-img img{
+        width: 100%;
+        height: 50%;
+    }
+    
+    /* Responsive styles */
+    @media (max-width: 768px) {
+      ul {
+        /* flex-direction: column; */
+        justify-content: center;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        background-color: rgba(145, 124, 9, 0.95);
+        display: none;
+        padding: 10px 0;
+      }
+
+      ul.show {
+        display: flex;
+      }
+
+      .menu-icon {
+        display: flex;
+      }
+    }
+    .second-img img{
+        width: 30%;
+        height: 40%; 
+        margin-top: 250px;
+        margin-left: 50px;
+    }
+    .img img{
+        width: 100%;
+        height: 50%;
+    }
+    .img1 img{
+        width: 25%;
+        margin-left: 50px;
+
+    }
+    p{
+        margin-left: 500px;
+        margin-top: 10px;
+    }
+    .abc{
+        width: 25vw;
+        margin-top: 20px;
+        margin-left: 60px;
+    }
+    .footer-heading{
+     font-weight: 800;
+     color: white;
+     cursor: pointer;
+    }
+    a{
+        color: white;
+        text-decoration: none;
+        display: flex;
+        justify-content: center;
+    }
+    a:hover{
+        transition: 0.3s ease;
+        color: red;
+    }
+    h3{
+        justify-content: center;
+        cursor: pointer;
+        text-align: center;
+    }
+    .contactus{
+        margin-left: 30vw;
+        margin-top: -80px;
+    }
+    input{
+        margin-left: 72%;
+        height: 5vh;
+        border-radius: 10px;
+        border: 0;
+    }
+    .btn2{
+        background-color: rgb(75, 75, 255);
+        column-rule: white;
+        border-radius: 5px;
+        width: 5%;
+        height: 5vh;
+        border: 0;
+        color: white;
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="watches">Watches</div>
+
+    <div class="menu-icon" onclick="toggleMenu()">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+
+    <ul id="menu">
+      <li><a href="Watches.html">Home</a></li>
+      <li><a href="WAbout.html">About</a></li>
+      <li><a href="WCollection.html">Collection</a></li>
+      <li><a href="WContact.html">Contact</a></li>
+    </ul>
+  </nav>
+      <!-- About Us Section Start -->
+<section id="about" style="padding: 60px 20px; background-color: #f4f4f4; text-align: center; font-family: sans-serif;">
+  <h2 style="font-size: 36px; color: #222; margin-bottom: 20px;">About Us</h2>
+  
+  <p style="max-width: 800px; margin: auto; font-size: 18px; line-height: 1.8; color: #444;">
+    <strong>Time is not just measured in seconds — it's felt in moments.</strong><br><br>
+    At <strong>My Watches</strong>, we craft more than just timepieces. We design experiences — elegant, precise, and timeless.<br><br>
+    Our journey started with a simple belief: <em>everyone deserves a premium-quality watch without the premium price tag</em>.<br><br>
+    From the materials we use to the way we design, every watch tells a story — <strong>your story</strong>.
+  </p>
+
+  <ul style="list-style: none; padding: 0; margin-top: 30px; color: #333; font-size: 16px;">
+    <li>✅ Premium materials like stainless steel & genuine leather</li>
+    <li>✅ Water-resistant designs</li>
+    <li>✅ 2-year warranty on all watches</li>
+    <li>✅ Trusted by 10,000+ happy customers</li>
+    <li>✅ Stylish for every occasion — casual or formal</li>
+  </ul>
+
+  <a href="#collection" style="display: inline-block; margin-top: 30px; padding: 12px 30px; background-color: #e92f4e; color: white; text-decoration: none; border-radius: 5px; font-weight: bold;">
+    Explore Collection
+  </a>
+</section>
+<!-- About Us Section End -->
+<!-- Our Story Section Start -->
+<section id="our-story" style="padding: 60px 20px; background-color: #fff; text-align: center; font-family: sans-serif;">
+  <h2 style="font-size: 34px; color: #222; margin-bottom: 20px;">Our Story</h2>
+  
+  <p style="max-width: 800px; margin: auto; font-size: 18px; line-height: 1.8; color: #444;">
+    It all began with a passion for timeless design and a frustration with overpriced luxury watches.  
+    <br><br>
+    We wanted to bridge the gap between quality and affordability. With that goal in mind, <strong>My Watches</strong> was born — a brand that blends precision craftsmanship with minimalist elegance.  
+    <br><br>
+    Every watch we produce reflects our dedication to durability, comfort, and classic style. Our team of watchmakers and designers work together to bring you timepieces that feel just as good as they look.
+  </p>
+</section>
+<!-- Our Story Section End -->
+
+</body>
+</html>
+
+

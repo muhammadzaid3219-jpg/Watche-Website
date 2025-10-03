@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bebas+Neue&family=Bitcount+Ink:wght@100..900&family=Dancing+Script:wght@400..700&family=Pacifico&family=Roboto:ital,wght@0,100..900;1,100..900&family=Style+Script&family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Watches</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: rgba(255, 180, 18, 0.815);
+      padding: 10px 20px;
+      position: relative;
+    }
+
+    .watches {
+      font-size: 30px;
+      font-weight: 800;
+      color: white;
+      cursor: pointer;
+    }
+
+    ul {
+      list-style-type: none;
+      display: flex;
+      gap: 5%;
+    }
+
+    ul li a {
+      text-decoration: none;
+      color: white;
+      font-size: 18px;
+      transition: 0.5s ease;
+    }
+
+    ul li a:hover {
+      color: red;
+    }
+
+    /* Hamburger menu icon */
+    .menu-icon {
+      display: none;
+      flex-direction: column;
+      cursor: pointer;
+    }
+
+    .menu-icon div {
+      width: 25px;
+      height: 3px;
+      background-color: white;
+      margin: 3px;
+    }
+   
+    .bg-img img{
+        width: 100%;
+        height: 50%;
+    }
+    
+    /* Responsive styles */
+    @media (max-width: 768px) {
+      ul {
+        /* flex-direction: column; */
+        justify-content: center;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        background-color: rgba(145, 124, 9, 0.95);
+        display: none;
+        padding: 10px 0;
+      }
+
+      ul.show {
+        display: flex;
+      }
+
+      .menu-icon {
+        display: flex;
+      }
+    }
+    .second-img img{
+        width: 30%;
+        height: 40%; 
+        margin-top: 250px;
+        margin-left: 50px;
+    }
+    .img img{
+        width: 100%;
+        height: 50%;
+    }
+    .img1 img{
+        width: 25%;
+        margin-left: 50px;
+
+    }
+    p{
+        margin-left: 500px;
+        margin-top: 10px;
+    }
+    .abc{
+        width: 25vw;
+        margin-top: 20px;
+        margin-left: 60px;
+    }
+    .footer-heading{
+     font-weight: 800;
+     color: white;
+     cursor: pointer;
+    }
+    a{
+        color: white;
+        text-decoration: none;
+        display: flex;
+        justify-content: center;
+    }
+    a:hover{
+        transition: 0.3s ease;
+        color: red;
+    }
+    h3{
+        justify-content: center;
+        cursor: pointer;
+        text-align: center;
+    }
+    .contactus{
+        margin-left: 30vw;
+        margin-top: -80px;
+    }
+    input{
+        margin-left: 72%;
+        height: 5vh;
+        border-radius: 10px;
+        border: 0;
+    }
+    .btn2{
+        background-color: rgb(75, 75, 255);
+        column-rule: white;
+        border-radius: 5px;
+        width: 5%;
+        height: 5vh;
+        border: 0;
+        color: white;
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="watches">Watches</div>
+
+    <div class="menu-icon" onclick="toggleMenu()">
+      <div></div>
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+
+    <ul id="menu">
+      <li><a href="Watches.html">Home</a></li>
+      <li><a href="WAbout.html">About</a></li>
+      <li><a href="WCollection.html">Collection</a></li>
+      <li><a href="WContact.html">Contact</a></li>
+    </ul>
+  </nav>
+      <div class="img">
+        <img src="https://img.freepik.com/free-photo/futuristic-time-machine_23-2151599397.jpg?semt=ais_hybrid&w=740&q=80" alt="">
+      </div>
+      <div class="img1">
+        <img src="https://images.unsplash.com/photo-1708651145401-6be804cd02d4?fm=jpg&q=60&w=3000&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDMzfHx8ZW58MHx8fHx8" alt="">
+      </div>
+      <h2 style="margin-left: 500px; margin-top: -400px;">OUR STORY</h2>
+      <p>Memphis clinched a spot in the play-in tournament with the victory, but the <br> fight for seeding continues. The race for the No. 8 spot in the West -- and the <br> safety net of having to win just one of two games to make the playoffs -- could <br> come down to the regular seasons final day, when Memphis and Golden State <br> meet. The good thing for the Grizzlies is they dont have to leave home until that <br> matchup as they have games against Dallas and two against Sacramento <br> before the finale.    At My Watches, time is more than just numbers on a dial — it’s  <br> a reflection of who we are.
+    Founded with a passion for craftsmanship and a love <br> for timeless design, we set out to create watches that blend precision engineering <br> with modern elegance. Every piece we craft tells a story — of heritage, innovation, <br> and the pursuit of excellence.
+    From our very first design to our latest collection, <br> our mission has remained the same: to offer timepieces that do more than just <br> tell time — they define it.</p>
+      <h3 style="color: Black; margin-top: 300px; margin-left: 70px; font-size: 40px; font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;">COLLECTIONS</h3>
+      <div>
+        <img class="abc" src="https://cdn.shopify.com/s/files/1/0003/5815/4293/files/SV-Modicci_Cam001_M7.png?v=1757570442" alt="">
+      <h5 style="margin-left: 150px; font-weight: bold; font-size: 20px;">ADRIATICA ADR</h5>
+      <h5 style="margin-left: 208px; color: brown;">$650</h5>
+      </div>
+      <div style="margin-left: 270px; margin-top: -400px; cursor: pointer;">
+              <img class="abc" src="https://static-01.daraz.pk/p/1cf9951278d318795a586d472bc05749.jpg" alt="">
+      <h5 style="margin-left: 150px; font-weight: bold; font-size: 20px;">SEIKO SNZGO7KI</h5>
+      <h5 style="margin-left: 208px; color: brown;">$126</h5>
+      </div>
+      <div style="margin-left: 520px; margin-top: -400px; cursor: pointer;">
+              <img class="abc" src="https://currenwatches.com.pk/cdn/shop/files/cdsccddsds.jpg?v=1708605434" alt="">
+      <h5 style="margin-left: 150px; font-weight: bold; font-size: 20px;">ROAMER RM 220837</h5>
+      <h5 style="margin-left: 208px; color: brown;">$250</h5>
+      </div>
+      <div style="margin-left: 790px; margin-top: -400px; cursor: pointer;">
+              <img class="abc" src="https://i0.wp.com/ibucket.pk/wp-content/uploads/2024/08/S95db6ca793ce43c486c8260fa4e391afb.webp?fit=800%2C800&ssl=1" alt="">
+      <h5 style="margin-left: 180px; font-weight: bold; font-size: 20px;">IBUCKET</h5>
+      <h5 style="margin-left: 208px; color: brown;">$300</h5>
+      </div>
+
+      <div style="margin-left: 360px; margin-top: 100px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; font-size: 25px;" class="customer-saying">
+        <h1>WHAT CUSTOMER ARE SAYING</h1>
+      </div>
+       <br>
+       <br>
+       <br>
+      <div class="customer-image">
+        <img style="width: 4vw; height: 10vh; margin-left: 20vw; border-radius: 20px;" src="https://i.pinimg.com/736x/da/80/60/da80603027e5e3eaf72af1fedcd4a29a.jpg" alt="">
+        <h3 style="margin-left: -540px; margin-top: -50px;">NIKE BOVE</h3>
+        <p style="color: gray; margin-left: 350px;">Nisi cumque in necessitatibus molestiae eaque <br> excepturi ab. Laboriosam ipsam voluptatem <br> voluptatibus labore quam nihil. Quasi occaecati quos <br> ratione quia aut molestiae velit et.</p>
+      </div>
+      <div style="margin-left: 510px; margin-top: -120px;" class="customer-image">
+        <img style="width: 4vw; height: 10vh; margin-left: 20vw; border-radius: 20px;" src="https://i.pinimg.com/originals/dd/c3/11/ddc31100ac41787b663d5f9a0b5675c3.jpg" alt="">
+        <h3 style="margin-left: 38px; margin-top: -50px;">AINARA VERGARA</h3>
+        <p style="color: gray; margin-left: 350px;">Nisi cumque in necessitatibus molestiae eaque <br> excepturi ab. Laboriosam ipsam voluptatem <br> voluptatibus labore quam nihil. Quasi occaecati quos <br> ratione quia aut molestiae velit et.</p>
+      </div> <br><br><br>
+      <footer style="background-color: gray; height: 200px;">
+        <div class="footer-heading">WATCH</div>
+        <p style="color: white; margin-left: 1px;">Memphis clinched a spot in the play-in tournament <br> with the victory, but the fight for seeding continues.</p>
+        <div class="menu">
+            <h3 style="color: white; font-weight: bold;">MENU</h3>
+            <a href="Watches.html">Home</a>
+            <a href="WAbout.html">About</a>
+            <a href="WCollection.html">Collection</a>
+            <a href="WContact.html">Contact</a>
+        </div>
+        <div class="contactus">
+            <a href="">Contact Us</a>
+            <a href="">My Account</a>
+        </div>
+        <div style="color: rgb(63, 63, 63); margin-top: 60px; margin-left: 1170px;">&copy; Watches Website</div> 
+        <div>
+            <h3 style="color: white; font-weight: 700; margin-top: -160px; margin-left: 900px;">SIGNUP FOR OUR LATEST NEWS</h3>
+            <input type="Email" placeholder="Enter Your Email" required name="" id="">
+            <button class="btn2">Submit</button>
+        </div>
+      </footer>
+
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById('menu');
+      menu.classList.toggle('show');
+    }
+    
+  </script>
+</body>
+</html>
+
+
